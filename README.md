@@ -2,6 +2,8 @@
 
 A Windows app that reads your EverQuest inventory export and logs, and suggests better gear and augments for all 16 classes. It never reads the game's memory or sends keys or clicks to it.
 
+EQ Gear Advisor is an unofficial fan project. It is not made, endorsed or supported by Daybreak Game Company.
+
 - [Manual](MANUAL.md)
 - [Changelog](CHANGELOG.md)
 - [How the scoring works, and how sure we are](docs/eq-math.md)
