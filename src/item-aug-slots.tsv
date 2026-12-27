@@ -1,0 +1,3 @@
+worn_slot	aug_types_on_file	real_slots_in_order	confidence	note
+Primary	3,5,8,20	3,5,8,8,20	established	Caster staffs and priest two-handed hammers have two type 8 slots. Our file dropped the repeat.
+Fingers,Neck,Back,Ear	3,5,8,18,19	3,5,8,18,19,19	likely	Six slots in the game exports. A type 19 only aug sits in slot 5 of a ring and slot 6 of an earring, so slots 5 and 6 are type 19.

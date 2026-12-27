@@ -1,0 +1,15 @@
+name	source	weapon	worn_slots	types	base_damage	backstab	proc
+Winnowyl's Potato	group tier 1	1H	Primary,Secondary	4,8	25	19	
+Razor-Parchment	group tier 1	2H	Primary	4,8	41		
+Hollow Soulgem	group tier 2	1H	Primary,Secondary	4,8	25	19	
+Reactive Hollow Soulgem	group tier 2	1H	Primary,Secondary	4,8	25	19	Remote Healing Blessing
+Harmonious Hollow Soulgem	group tier 2	1H	Primary,Secondary	4,8	25	19	Sympathetic Remote Healing Flood
+Honed Gem of Mirrored Coins	group tradeskill	1H	Primary,Secondary	4,8	26	20	
+Reactive Honed Gem of Mirrored Coins	group tradeskill	1H	Primary,Secondary	4,8	26	20	Burst of Flames
+Harmonious Honed Gem of Mirrored Coins	group tradeskill	1H	Primary,Secondary	4,8	26	20	Sympathetic Burst of Flames
+Magnetic Stone Shards	group tier 2	2H	Primary	4,8	42		
+Reactive Magnetic Stone Shards	group tier 2	2H	Primary	4,8	42		Remote Healing Blessing
+Harmonious Magnetic Stone Shards	group tier 2	2H	Primary	4,8	42		Sympathetic Remote Healing Flood
+Sharpened Gem of Mirrored Coins	group tradeskill	2H	Primary	4,8	43		
+Reactive Sharpened Gem of Mirrored Coins	group tradeskill	2H	Primary	4,8			Blaze of Fire
+Harmonious Sharpened Gem of Mirrored Coins	group tradeskill	2H	Primary	4,8			Sympathetic Blaze of Fire

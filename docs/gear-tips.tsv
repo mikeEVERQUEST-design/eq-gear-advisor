@@ -1,0 +1,26 @@
+id	classes	confidence	detect	headline	why
+caster-shield	WIZ,MAG,ENC,NEC	established	Secondary worn is a shield/buckler	A shield on a caster? Really?	A two-handed staff has a proc about 2.5 times as big and holds the bigger two-handed proc aug. The one-hander and shield pair can show slightly more raw stats, so this is about damage, not total stats.
+caster-offhand-empty	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established	Primary is one-handed (Wand, Athame, Mace...) and Secondary Empty	Your off hand is empty	A one-hander with nothing beside it gives up a whole item. Add an off-hand item or use a staff.
+melee-offhand-empty	WAR,MNK,ROG,RNG,BRD,BST	established	Primary is known to be one-handed and Secondary Empty	Your off hand is empty	These classes dual wield; the second weapon's swings are missing.
+reactive-on-caster	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established	Primary/Secondary holds any aug named 'Reactive ...' (staffs hold two weapon augs, so check both)	That proc only works if you swing	Reactive augs fire on weapon hits. Harmonious ones fire when you cast a damaging spell.
+harmonious-on-melee	WAR,MNK,ROG,BER	established	Any worn aug named 'Harmonious ...' in Primary/Secondary	That proc needs a spell	Harmonious augs fire on damaging spells, which these classes don't cast. Reactive is the one for weapon hits.
+assaulting-on-caster	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established	Worn aug with 'Assaulting' in the name	Combat-skill aug on a caster	It fires only on combat skills. In our wizard logs it was 0.014% of damage.
+attacker-missing	WAR,PAL,SHD,RNG,MNK,BRD,ROG,BST,BER	established	SpecialAugs.Missing()	Missing Attacker augs	Players treat all four as a must. Already shown first by the app.
+casting-missing	WIZ,MAG,ENC,NEC,DRU,SHM	opinion	SpecialAugs.Missing()	Missing Casting augs	The type 18/19 sets give one per set, so an empty set is a free gain.
+lore-clash	ALL	established	SpecialAugs.Clash(a,b) for a suggestion against worn augs	You can't wear both	Same lore set, so the game allows only one. Never suggest the second.
+double-ventral	ALL	established	Two worn augs with 'Ventral Defense' effect	Two Ventral Defense augs	Only the best one counts, so the other slot is free for something else.
+empty-aug	ALL	established	Empty type 7/8, 5, 18/19 or 3 slot on a worn item	Empty aug slot	Almost any aug beats nothing. Type 7/8 first, then 18/19, then 5 and 3.
+attack-over-cap	WAR,PAL,SHD,RNG,MNK,BRD,ROG,BST,BER	established	Worn item Attack above 850	Attack is past the cap	Item Attack above 850 does nothing. Attacker augs are separate and still count.
+no-stats-set	ALL	established	Worn item's class list lacks the character's class, or its level is above the character's	This item isn't for you	The item gives nothing or can't be worn.
+empty-worn-slot	ALL	established	Any of the worn slots is Empty (Charm, Power Source, Range, Ammo included; Secondary only via the off-hand rows)	Empty gear slot	Even a poor item gives stats. Power Source and Charm are the ones most often forgotten.
+old-type3	ALL	opinion	Type 3 aug whose spell is 2+ ranks of 5 levels below the character	Outdated focus aug	It boosts a spell you have probably replaced. We can't see your spell bar, so say 'check'.
+tank-low-ac	WAR,PAL,SHD	established	Suggested or worn item in a slot has much less AC and HP than an owned one, traded for damage stats	Tank wearing damage gear	Survival is what the raid needs from you first.
+tank-no-shield	WAR,PAL,SHD	established	2H weapon worn and no shield anywhere in the export	No shield in your bags	In live raid logs, warriors with a shield on took monster hits up to about 7% smaller. Two-handers are fine for damage, but own a shield for hard hits.
+rogue-piercer	ROG	established	Primary is not a piercing weapon (needs weapon skill data)	You can't backstab with that	Backstab needs a piercing weapon in the main hand, and it is a large part of rogue damage.
+monk-heavy	MNK	established	Not detectable: the export has no weight	Weight	Monks lose AC when carrying too much. Listed only as an idea.
+berserker-1h	BER	established	Primary is one-handed	Berserkers want two hands	Their skills need a two-handed weapon.
+ranger-bow	RNG	established	Range slot is Empty or not a bow	No bow equipped	Bow damage is a main part of ranger damage.
+dead-weight	ALL	established	A bag or bank item scores clearly above the worn one (existing FREE rule)	You already own better	Already in the app; keep it first.
+wrong-belt-caster	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established	Waist effect is 'Boon of the Seeress'	That's a melee belt	Its effect only adds 500 damage to weapon procs. Belts with Treaded Boon of Potential add 5,000 to each damage spell and can add a heal when you heal.
+wrong-belt-melee	WAR,MNK,ROG,BER	established	Waist effect is 'Treaded Boon of Potential'	That's a caster belt	Its effect needs spells you don't have. Belts with Boon of the Seeress add 500 damage to weapon procs.
+wrong-version	ALL	established	Any owned aug is in convertible-augs.tsv and another version of the same family lists the class	Convert this one	Same aug, better effect for you.

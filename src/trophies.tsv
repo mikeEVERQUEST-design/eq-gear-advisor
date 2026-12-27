@@ -1,0 +1,59 @@
+P	Banner of the Outer Brood	105	105	105	105	105	105	225	225	0	0	0	105
+P	Crest of Heroism	95	95	95	95	95	95	200	200	0	0	0	95
+P	Subterranean Lily Bloom	85	85	85	85	85	85	175	175	0	0	0	85
+P	Shadow Torchiere	75	75	75	75	75	75	150	150	0	0	0	75
+P	Temple Torchery	65	65	65	65	65	65	125	125	0	0	0	65
+P	Rallos Zek's Axe Replica	55	55	55	55	55	55	100	100	0	0	0	55
+P	Mortal's Ethereal Wonder	50	50	50	50	50	50	75	75	0	0	0	50
+P	Scavenger's Prize	15	15	15	15	15	15	50	50	200	2000	0	15
+P	Lost Wayfarer's Tent	12	12	12	12	12	12	50	50	200	3000	0	12
+P	Trophy of Duality	10	10	10	10	10	10	20	20	150	750	0	10
+P	Replica of the Qeynos Claymore	5	5	5	5	5	5	20	20	100	500	0	5
+P	Trophy of the Seafarer	5	5	5	5	5	5	10	10	75	400	0	5
+P	Idol of the Prismatic	4	4	4	4	4	4	0	0	0	0	0	4
+P	Golden Helm of Rallos Zek	0	0	0	0	0	0	0	0	75	600	0	0
+P	Trophy of the Landing	0	0	0	20	0	0	0	0	45	0	0	0
+P	Trophy of the Waste	0	0	0	0	0	0	40	0	0	0	0	0
+P	Trophy of Burning Towers (tier 1)	6	0	0	0	0	0	0	0	0	0	0	0
+P	Trophy of the Bookkeeper (tier 1)	0	6	0	0	0	0	0	0	0	0	0	0
+P	Trophy of Sleep (tier 1)	0	0	0	0	0	0	0	0	12	50	0	0
+P	Trophy of Dreams (tier 1)	0	0	0	0	0	0	0	0	12	0	0	0
+P	Trophy of the Fearful Forest (tier 1)	0	0	0	0	0	0	0	0	0	50	0	0
+P	Trophy of Burning Towers (tier 2)	8	0	0	0	0	0	0	0	0	0	0	0
+P	Trophy of the Bookkeeper (tier 2)	0	8	0	0	0	0	0	0	0	0	0	0
+P	Trophy of Sleep (tier 2)	0	0	0	0	0	0	0	0	15	75	0	0
+P	Trophy of Dreams (tier 2)	0	0	0	0	0	0	0	0	15	0	0	0
+P	Trophy of the Fearful Forest (tier 2)	0	0	0	0	0	0	0	0	0	75	0	0
+P	Trophy of Burning Towers (tier 3)	10	0	0	0	0	0	0	0	0	0	0	0
+P	Trophy of the Bookkeeper (tier 3)	0	10	0	0	0	0	0	0	0	0	0	0
+P	Trophy of Sleep (tier 3)	0	0	0	0	0	0	0	0	17	100	0	0
+P	Trophy of Dreams (tier 3)	0	0	0	0	0	0	0	0	17	0	0	0
+P	Trophy of the Fearful Forest (tier 3)	0	0	0	0	0	0	0	0	0	100	0	0
+P	Trophy of Burning Towers (tier 4)	12	0	0	0	0	0	0	0	0	0	0	0
+P	Trophy of the Bookkeeper (tier 4)	0	12	0	0	0	0	0	0	0	0	0	0
+P	Trophy of Sleep (tier 4)	0	0	0	0	0	0	0	0	27	125	0	0
+P	Trophy of Dreams (tier 4)	0	0	0	0	0	0	0	0	27	0	0	0
+P	Trophy of the Fearful Forest (tier 4)	0	0	0	0	0	0	0	0	0	125	0	0
+P	Trophy of Burning Towers (tier 5)	14	0	0	0	0	0	0	0	0	0	0	0
+P	Trophy of the Bookkeeper (tier 5)	0	14	0	0	0	0	0	0	0	0	0	0
+P	Trophy of Sleep (tier 5)	0	0	0	0	0	0	0	0	30	150	0	0
+P	Trophy of Dreams (tier 5)	0	0	0	0	0	0	0	0	30	0	0	0
+P	Trophy of the Fearful Forest (tier 5)	0	0	0	0	0	0	0	0	0	150	0	0
+G	Empowered Trophy of Hardened Steel	0	0	0	0	0	20	0	0	50	250	0	0
+G	Empowered Trophy of the Coral Ophidian	0	0	0	0	20	0	0	0	0	0	0	0
+G	Empowered Trophy of Resplendent Purity	0	0	0	0	0	0	0	0	0	0	0	20
+G	Empowered Trophy of Devout Worship	15	15	0	0	0	0	0	0	0	0	0	0
+G	Empowered Trophy of the Flowing Wind	0	0	0	10	0	0	0	0	0	0	0	0
+G	Empowered Trophy of Order and Law	0	0	20	0	0	0	0	0	0	0	0	0
+G	Trophy of Tormax	20	20	0	0	0	0	0	0	0	0	0	0
+G	Trophy of the Unspoken Raid	0	0	0	20	0	0	0	0	60	0	0	0
+G	Trophy of the Eye	0	0	20	0	0	0	20	0	0	0	0	0
+G	Trophy of the Fist	0	0	0	0	0	20	0	0	0	0	0	0
+G	Trophy of Grelleth	0	0	20	0	0	0	50	0	0	0	0	0
+G	Trophy of Danela	0	0	0	0	0	0	50	50	0	0	0	0
+G	Trophy of Marnek	0	0	0	0	0	0	0	0	0	400	0	0
+G	Trophy of Expanding Life	0	0	0	0	0	0	0	0	0	350	0	0
+G	Trophy of Filth	0	0	0	0	0	0	0	0	45	0	0	0
+G	Trophy of the Skirmisher	0	0	0	0	0	0	0	0	35	0	0	0
+G	Trophy of the Careful Combatant	0	0	0	0	0	0	20	0	0	0	0	0
+G	Trophy of the Retaliator	0	0	0	0	0	0	0	20	0	0	0	0

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EQ Gear Advisor</title>
+<meta name="claude:search" content="Download page for EQ Gear Advisor, a free Windows program for EverQuest players. It shows a large screenshot of the app, what it does, how to set it up, the Windows warning to expect, and what the program reads. Carved stone and gold look, like a classic fantasy game website.">
+<meta name="description" content="A free Windows app that finds EverQuest gear and augment upgrades, starting with the ones already in your bags. Unofficial fan tool.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:Cinzel;src:url(img/cinzel.ttf);font-weight:400 900;font-display:swap}
+:root{color-scheme:dark;--stone:#1b1512;--deep:#120e0c;--ink:#f3e9d8;--soft:#cbbba2;--gold:#e6bd62;--line:#5b4526;--blue:#7fb8f5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--stone);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,56px);font-weight:700}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:700}
+h3{font-size:20px;font-weight:700;color:var(--gold)}
+p{margin:0;max-width:66ch}
+code{font:600 .93em Consolas,ui-monospace,monospace;background:#000a;padding:2px 7px;border-radius:4px;overflow-wrap:anywhere}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(20px,3vw)}
+.band{padding-block:clamp(44px,6vw,84px)}
+.top{background:linear-gradient(#1b1512b0,#1b1512 96%),url(img/stone.jpg) center top/cover}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding-block:16px}
+nav b{display:flex;align-items:center;gap:12px;font:700 20px Cinzel,Georgia,serif;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;padding-block:10px}nav a:hover{color:var(--gold)}
+.hero{display:grid;gap:28px 48px;padding-block:clamp(20px,3vw,44px) clamp(40px,5vw,72px)}
+.lead{display:grid;gap:18px;justify-items:start;align-content:center}
+.lead p{font-size:19px}
+.shot{border:2px solid #a77b34;border-radius:6px;box-shadow:0 0 0 5px #0d0a08,0 0 0 6px #6d5126,0 24px 60px #000b}
+figure{margin:0}figcaption{color:var(--soft);font-size:14px;margin-top:16px}
+.get{display:inline-block;background:linear-gradient(#f6d88d,#c58f35);color:#2a1a05;font:700 20px Cinzel,Georgia,serif;text-decoration:none;padding:16px 30px;border-radius:5px;border:1px solid #ffe9b5;box-shadow:0 3px 0 #6d4a14}
+.get:hover{filter:brightness(1.08)}
+.small{color:var(--soft);font-size:15px}
+.two{display:grid;gap:32px 56px;align-items:center}
+.list{display:grid;gap:22px;margin:24px 0 0;padding:0;list-style:none}
+.dark{background:var(--deep);border-block:1px solid var(--line)}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:18px 12px;margin-top:26px}
+.row img{width:100%;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line);border-radius:4px}
+.row figcaption{margin-top:8px;text-align:center;color:var(--ink);font-size:15px}
+ol{display:grid;gap:18px 40px;margin:28px 0 0;padding-left:1.4em}
+ol li::marker{color:var(--gold);font:700 20px Cinzel,Georgia,serif}ol li{padding-left:8px}
+.warn{background:#e6bd62;color:#23180a}.warn .small{color:#4b3514}.warn code{background:#fff6}
+.cols{display:grid;gap:28px 48px;margin-top:26px}
+.cols ul{margin:10px 0 0;padding-left:1.2em}.cols li{margin-top:6px}
+footer{background:var(--deep);border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer .in{display:grid;gap:14px;padding-block:36px}
+footer p{max-width:90ch}
+@media(min-width:900px){.row{grid-template-columns:repeat(7,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center}.two{grid-template-columns:minmax(0,1fr) minmax(0,440px)}ol{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<nav aria-label="Page"><b><img src="img/logo.png" width="44" height="44" alt="">EQ Gear Advisor</b><a href="#does">What it does</a><a href="#setup">Setup</a><a href="#safety">Safety</a></nav>
+<div class="hero">
+<div class="lead">
+<h1>Find the upgrades already in your bags</h1>
+<p>EQ Gear Advisor reads your EverQuest inventory export and shows better gear and augments for your class: first what you already own, then what to go and get.</p>
+<a class="get" href="https://drive.google.com/uc?export=download&amp;id=1xJDiaouC1816XS3k0fZxybRe4ivFKnMV">Download for Windows</a>
+<p class="small">Google shows a warning first: choose <b>Download anyway</b>. Free, about 7 MB, for Windows 10 or 11. If nothing happens, get it from <a href="https://drive.google.com/drive/folders/1fickIaF0sWs88WqnGkx4jMocAowv-jU7">the download folder</a>.</p>
+<p class="small">Unofficial fan tool, not made or endorsed by Daybreak.</p>
+</div>
+<figure><img class="shot" src="img/app.jpg" width="1320" height="852" alt="The EQ Gear Advisor window: a character sheet with totals, worn slots around a wizard portrait, and a list of three free upgrades"><figcaption>Shown with a made-up character. On your PC, slots show the item pictures from your own EverQuest folder.</figcaption></figure>
+</div></div></header>
+<main>
+<section class="band" id="does"><div class="in two">
+<div>
+<h2>Every slot, compared for your class</h2>
+<ul class="list">
+<li><h3>Free upgrades</h3><p>Gear and augs in your bags or bank that beat what you're wearing, with the bag and slot they're in.</p></li>
+<li><h3>Upgrades to get</h3><p>Raid drops and raid tradeskill gear, weapons included, sorted by how much better you'd be at your class's job. The percentages are rough, and best used to decide what to chase first.</p></li>
+<li><h3>Augments</h3><p>Suggestions are checked against slot type, worn slot and class. When the fit isn't confirmed, the app tells you to check it in game.</p></li>
+<li><h3>Item window</h3><p>Click a piece of gear to see it as the game shows it, augs added in, and click an effect to read what it does.</p></li>
+<li><h3>Aug picker</h3><p>Try any aug on a copy of your gear and see how your stats change, without touching the game.</p></li>
+<li><h3>Alycin mode</h3><p>Set a target for each heroic stat, such as 4,000, and get the aug swaps that bring you closest.</p></li>
+<li><h3>Trophies and AAs</h3><p>Tick your house and guild hall trophies and fill in your AAs, so your totals count them.</p></li>
+<li><h3>Several characters</h3><p>Playing more than one account? Each logged-in character gets its own window.</p></li>
+</ul>
+</div>
+<figure><img class="shot" src="img/list.jpg" width="535" height="722" loading="lazy" alt="The Upgrades to get list, with tips, must-have augs and gear sorted by gain"><figcaption>Upgrades to get, with tips and must-have augs at the top.</figcaption></figure>
+</div></section>
+<section class="band dark"><div class="in">
+<h2>All 16 classes</h2>
+<p style="margin-top:14px">Each class is scored by its role: tanks on surviving, priests on healing, everyone else on damage. It's aimed at high-level raid gear on live servers.</p>
+<div class="row">
+<figure><img src="img/WAR.jpg" alt="" loading="lazy"><figcaption>Warrior</figcaption></figure>
+<figure><img src="img/CLR.jpg" alt="" loading="lazy"><figcaption>Cleric</figcaption></figure>
+<figure><img src="img/WIZ.jpg" alt="" loading="lazy"><figcaption>Wizard</figcaption></figure>
+<figure><img src="img/RNG.jpg" alt="" loading="lazy"><figcaption>Ranger</figcaption></figure>
+<figure><img src="img/SHD.jpg" alt="" loading="lazy"><figcaption>Shadow Knight</figcaption></figure>
+<figure><img src="img/DRU.jpg" alt="" loading="lazy"><figcaption>Druid</figcaption></figure>
+<figure><img src="img/PAL.jpg" alt="" loading="lazy"><figcaption>Paladin</figcaption></figure>
+<figure><img src="img/MNK.jpg" alt="" loading="lazy"><figcaption>Monk</figcaption></figure>
+<figure><img src="img/BRD.jpg" alt="" loading="lazy"><figcaption>Bard</figcaption></figure>
+<figure><img src="img/ROG.jpg" alt="" loading="lazy"><figcaption>Rogue</figcaption></figure>
+<figure><img src="img/SHM.jpg" alt="" loading="lazy"><figcaption>Shaman</figcaption></figure>
+<figure><img src="img/NEC.jpg" alt="" loading="lazy"><figcaption>Necromancer</figcaption></figure>
+<figure><img src="img/MAG.jpg" alt="" loading="lazy"><figcaption>Magician</figcaption></figure>
+<figure><img src="img/ENC.jpg" alt="" loading="lazy"><figcaption>Enchanter</figcaption></figure>
+<figure><img src="img/BST.jpg" alt="" loading="lazy"><figcaption>Beastlord</figcaption></figure>
+<figure><img src="img/BER.jpg" alt="" loading="lazy"><figcaption>Berserker</figcaption></figure>
+</div>
+<p class="small" style="margin-top:14px">Portraits are AI-generated. You can also use your own picture.</p>
+</div></section>
+<section class="band" id="setup"><div class="in">
+<h2>Setup</h2>
+<ol>
+<li>Click <b>Download for Windows</b>, then <b>Download anyway</b>, and run <b>EQGearAdvisor-Setup</b>. It needs no administrator rights.</li>
+<li>Open <b>EQ Gear Advisor</b> from the new icon on your desktop.</li>
+<li>In game, type <code>/log on</code> once, so the app can tell who is logged in.</li>
+<li>In game, type <code>/outputfile inventory</code>. Do it again whenever your gear changes.</li>
+<li>If the app can't find your game, click <b>EverQuest folder...</b> and pick it.</li>
+<li>When there's a new version, the app asks to install it as it starts. Your settings are kept.</li>
+</ol>
+<p class="small" style="margin-top:26px">Used a test version before? Versions 42 and older won't find 1.0 by themselves, so run the installer once. Prefer no installer? <a href="https://drive.google.com/drive/folders/1fickIaF0sWs88WqnGkx4jMocAowv-jU7">The download folder</a> also has a zip with just the program: extract all of it and run <code>EQGearAdvisor.exe</code>.</p>
+</div></section>
+<section class="band warn"><div class="in">
+<h2>Google and Windows will probably warn you</h2>
+<p style="margin-top:14px">Google Drive says it can't scan the installer for viruses, because it's a program: choose <b>Download anyway</b> if you want it. Windows may then say it “protected your PC”, because the app has no paid signing certificate. If you're happy to go ahead, choose <b>More info</b>, then <b>Run anyway</b>. Only do that with a copy you got through this page.</p>
+</div></section>
+<section class="band" id="safety"><div class="in">
+<h2>What it reads, and what it never does</h2>
+<div class="cols">
+<div><h3>It reads</h3><ul><li>Your inventory and achievement exports</li><li>Your EverQuest log files</li><li>Item pictures and spell text in your EverQuest folder</li><li>Whether EverQuest is running</li></ul></div>
+<div><h3>It never</h3><ul><li>Reads the game's memory</li><li>Sends keys or clicks to the game</li><li>Changes game files</li><li>Sends anything about you or your characters</li></ul></div>
+</div>
+<p style="margin-top:26px">It goes online each time it starts, to look for a new version in the Google Drive folder and for item changes at items.sodeq.org. It also does when you press <b>Check item updates</b>, or when you agree to install a new version.</p>
+<p style="margin-top:14px">Daybreak has not reviewed or approved it. Settings and dated copies of your inventory exports stay on your PC, in <code>%APPDATA%\EQGearAdvisor</code>.</p>
+</div></section>
+</main>
+<footer><div class="in">
+<p>Aug sets and suggestions by Zarax: <a href="https://docs.google.com/spreadsheets/d/1kwLn79RtRPGlUNssOPp8weE5RlQHXizX3c7Y1d9iuBw/">type 18/19 sheet</a>, <a href="https://docs.google.com/spreadsheets/d/169FrG6VhhkDSNQJHNfCkdf-WIFBXkC7mZT898tkuol4/">type 3 sheet</a>. Crit formula by Galvanize: <a href="https://docs.google.com/spreadsheets/d/1dyHpsXQl4AWqnPQJ7wOct5KD9RVGgoNWIOaPE8DN_w8/">crit chance sheet</a>. Item stats from <a href="https://items.sodeq.org/">items.sodeq.org</a> and <a href="https://eqresource.com/">EQ Resource</a>, via <a href="https://github.com/Neclub/Armor-Stats">Armor-Stats</a>. Favors of Fortune augs from the Allakhazam wiki. Trophies from Fanra's EverQuest Wiki. Evolving cloak steps from <a href="https://eqtraders.com/">EQ Traders</a>. Lettering: Cinzel, under the SIL Open Font License.</p>
+<p>EQ Gear Advisor is an unofficial fan project. It is not made, endorsed or supported by Daybreak Game Company. EverQuest is a trademark of Daybreak Game Company LLC.</p>
+</div></footer>
+</body>
+</html>

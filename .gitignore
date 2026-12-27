@@ -1,0 +1,16 @@
+# builds
+*.exe
+*.zip
+/out/
+# signing keys and private names
+*.pem
+*.key
+*.sig
+private-names.txt
+# player files
+*-Inventory.txt
+*-Achievements.txt
+eqlog_*.txt
+# guild logos (no permission to share)
+src/art/guild_*.png
+__pycache__/

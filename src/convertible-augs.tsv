@@ -1,0 +1,37 @@
+family	name	effect	fires_on	classes	confidence	requirement	lore_group	conversion
+Velium Empowered Gem	Velium Empowered Gem of Freezing	Sympathetic Spike of Ice, 2,000 damage before crits	damaging spell	WIZ,MAG,ENC,NEC	established		Velium Empowered Gem	confirmed
+Velium Empowered Gem	Velium Empowered Gem of Freezing	Sympathetic Spike of Ice, 2,000 damage before crits	damaging spell	PAL,SHD,RNG,BST,DRU	opinion		Velium Empowered Gem	confirmed
+Velium Empowered Gem	Velium Empowered Gem of Striking	Boon of the Restless, +500 damage to most weapon procs	damage proc	WAR,MNK,ROG,BER	established		Velium Empowered Gem	confirmed
+Velium Empowered Gem	Velium Empowered Gem of Striking	Boon of the Restless, +500 damage to most weapon procs	damage proc	BRD	opinion		Velium Empowered Gem	confirmed
+Velium Empowered Gem	Velium Empowered Gem of Soothing	Sympathetic Hand of Remedy VII, about 1,730 healing to the party	heal	CLR	established		Velium Empowered Gem	confirmed
+Velium Empowered Gem	Velium Empowered Gem of Soothing	Sympathetic Hand of Remedy VII, about 1,730 healing to the party	heal	SHM	opinion		Velium Empowered Gem	confirmed
+Honed Gem of Mirrored Coins	Reactive Honed Gem of Mirrored Coins	Burst of Flames	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			confirmed
+Honed Gem of Mirrored Coins	Harmonious Honed Gem of Mirrored Coins	Sympathetic Burst of Flames	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			confirmed
+Sharpened Gem of Mirrored Coins	Reactive Sharpened Gem of Mirrored Coins	Blaze of Fire	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			confirmed
+Sharpened Gem of Mirrored Coins	Harmonious Sharpened Gem of Mirrored Coins	Sympathetic Blaze of Fire	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			confirmed
+Honed Gem of Unraveling Order	Reactive Honed Gem of Unraveling Order	Spike of Magic	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established	Challenger of Shattering of Ro		confirmed
+Honed Gem of Unraveling Order	Harmonious Honed Gem of Unraveling Order	Sympathetic Spike of Magic	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established	Challenger of Shattering of Ro		confirmed
+Sharpened Gem of Unraveling Order	Reactive Sharpened Gem of Unraveling Order	Hammer of Magic	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established	Challenger of Shattering of Ro		confirmed
+Sharpened Gem of Unraveling Order	Harmonious Sharpened Gem of Unraveling Order	Sympathetic Hammer of Magic	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established	Challenger of Shattering of Ro		confirmed
+Hollow Soulgem	Reactive Hollow Soulgem	Remote Healing Blessing	weapon hit	WAR,PAL	established			likely
+Hollow Soulgem	Harmonious Hollow Soulgem	Sympathetic Remote Healing Flood	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM,SHD	established			likely
+Magnetic Stone Shards	Reactive Magnetic Stone Shards	Remote Healing Blessing	weapon hit	WAR,PAL	established			likely
+Magnetic Stone Shards	Harmonious Magnetic Stone Shards	Sympathetic Remote Healing Flood	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM,SHD	established			likely
+Windstone of Virtue	Reactive Windstone of Virtue	Remote Healing Blessing	weapon hit	WAR,PAL	established	Challenger of Shattering of Ro	Windstone of Virtue	likely
+Windstone of Virtue	Harmonious Windstone of Virtue	Sympathetic Remote Healing Flood	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM,SHD	established	Challenger of Shattering of Ro	Windstone of Virtue	likely
+Fretful Prickler	Reactive Fretful Prickler	Remote Healing Blessing	weapon hit	WAR,PAL	established	Challenger of Shattering of Ro		likely
+Fretful Prickler	Harmonious Fretful Prickler	Sympathetic Remote Healing Flood	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM,SHD	established	Challenger of Shattering of Ro		likely
+Striking Gem of Perpetual Reverie	Reactive Striking Gem of Perpetual Reverie	Burst of Flames	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Striking Gem of Perpetual Reverie	Harmonious Striking Gem of Perpetual Reverie	Sympathetic Burst of Flames	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely
+Devastating Gem of Perpetual Reverie	Reactive Devastating Gem of Perpetual Reverie	Blaze of Fire	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Devastating Gem of Perpetual Reverie	Harmonious Devastating Gem of Perpetual Reverie	Sympathetic Blaze of Fire	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely
+Honed Gem of Uprising	Reactive Honed Gem of Uprising	Spike of Ice	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Honed Gem of Uprising	Harmonious Honed Gem of Uprising	Sympathetic Spike of Ice	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely
+Phantasmal Luclinite Gem of Striking	Reactive Phantasmal Luclinite Gem of Striking	Spike of Magic	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Phantasmal Luclinite Gem of Striking	Harmonious Phantasmal Luclinite Gem of Striking	Sympathetic Spike of Magic	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely
+Phantasmal Luclinite Gem of Devastation	Reactive Phantasmal Luclinite Gem of Devastation	Hammer of Magic	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Phantasmal Luclinite Gem of Devastation	Harmonious Phantasmal Luclinite Gem of Devastation	Sympathetic Hammer of Magic	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely
+Luclinite Ensanguined Gem of Striking	Reactive Luclinite Ensanguined Gem of Striking	Spike of Magic	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Luclinite Ensanguined Gem of Striking	Congruent Luclinite Ensanguined Gem of Striking	Sympathetic Spike of Magic	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely
+Luclinite Ensanguined Gem of Devastation	Reactive Luclinite Ensanguined Gem of Devastation	Hammer of Magic	weapon hit	WAR,MNK,ROG,BER,BRD,PAL,SHD,RNG,BST	established			likely
+Luclinite Ensanguined Gem of Devastation	Congruent Luclinite Ensanguined Gem of Devastation	Sympathetic Hammer of Magic	damaging spell	WIZ,MAG,ENC,NEC,CLR,DRU,SHM	established			likely

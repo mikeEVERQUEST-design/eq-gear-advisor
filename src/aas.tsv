@@ -1,0 +1,38 @@
+name	max_rank	per_rank	total_at_max	changes	gear_advice	earned_by	confidence	source
+Enhanced Aggression	60	item Attack cap +10	600	Attack from items that counts	YES: Scoring.AttackCap	bought	confirmed	live game text, ranks 10 to 600
+Hero's Fortitude	122	AC 10 in 12 (78 at rank 94), Attack +10, item Attack cap +10	AC about 101, Attack 1,220, cap +1,220	AC, Attack and Attack from items that counts	YES: Scoring.AttackCap	achievements	confirmed at rank 94, max worked out	in-game AA window from mike, Dec 24, 2026
+Natural Durability	34	2, 5, 10% at the start, 34% at rank 34	34%	percent of base HP, the part from class, level and Stamina	HP per Heroic Sta: explains part of mike's 16	bought	confirmed	in-game AA window from mike, Dec 24, 2026
+Combat Stability	118	2, 5, 10% at the start, 145% at rank 118	145%	AC soft cap	no switch: raid gear is past the soft cap even with it	bought	confirmed on a caster	in-game AA window from mike, Dec 24, 2026
+Physical Enhancement	12	avoidance and AC soft cap, 5% each at rank 1	unknown	AC soft cap, avoidance	same as Combat Stability	bought	rank 1 only	Allakhazam (2016); BER BRD BST MNK PAL RNG ROG SHD WAR
+Combat Agility	99	unknown	unknown	melee avoidance	no	bought	rank only	in-game AA window from mike, Dec 24, 2026
+Armor of Wisdom	75	unknown	2,940 base AC, which the game counts as 245 effective	AC	no, a flat amount	bought	confirmed on a caster; other classes may differ	in-game AA window from mike, Dec 24, 2026
+General Sturdiness	100	+100 to rank 20, +200 for a while, much more later	90,000	HP	no, a flat amount	bought	confirmed	in-game AA window from mike, Dec 24, 2026
+Sturdiness	19 (Mar 2026)	HP +100 to rank 10, later unknown	at least 1,000	HP, warrior	no, a flat amount	bought	rank 10 only; do not extend it	Allakhazam (2014), rank 19 in a live log
+Hero's Vitality	122	HP, mana and endurance +25	3,050 each	HP, mana, endurance	no, a flat amount	achievements	confirmed at rank 96 (2,400), max worked out	in-game AA window from mike, Dec 24, 2026
+Veteran's Enhancement	1	HP +250, mana +250, Attack +75	250, 250, 75	HP, mana, Attack	no, a flat amount	account age	confirmed	live game text
+Mental Stamina	63	unknown	50,000	mana	no, a flat amount	bought	confirmed on a caster	in-game AA window from mike, Dec 24, 2026
+Item: Form of Endurance	XXXV	HP 90 at I, 2,900 at XXXI	3,300	HP	no, a flat amount	clicking items	good: value of the item's own effect	live spell file
+Item: Expanding Mind	XXX (rank 41)	mana 600 at I, 100 to 200 a step later	3,800	mana	no, a flat amount	clicking items	good: value of the item's own effect	live spell file
+Item: Form of Defense	XXXVI	AC effect 90 at I	3,080 in spell units	AC	no, a flat amount	clicking items	spell units, shown AC is lower	live spell file
+Item: Prismatic Ward	XXXIII	AC effect 375 at I	3,010 in spell units	AC, resists	no, a flat amount	clicking items	spell units, shown AC is lower; stacking with Form of Defense unknown	live spell file
+Item: Might of Stone	XXI	Attack 60 at I	610	Attack	no, a flat amount	clicking items	good: value of the item's own effect	live spell file
+Item: Gnoll Reaver Fortitude	5	AC 125, 230, 335, 440, 545	545	AC	no, a flat amount	clicking items	confirmed	live game text
+Innate Eminence	30	all seven stats +2	60	Str Sta Agi Dex Wis Int Cha	no	bought	confirmed	live game text, rank 30 in a live log
+Planar Power	70	most each stat can reach +5	350	normal stat limits	normal stats only, which the app scores at 0	bought	confirmed	live game text, rank 70 in a live log
+Hero's Resolution	61	all stats and their limits +5, regen and its item limit +2	305 to stats, 122 to regen	normal stats, regen	normal stats only	achievements	confirmed at rank 52 (260 and 104), max worked out	in-game AA window from mike, Dec 24, 2026
+Combat Fury	7 warrior	chance of a critical melee hit; first ranks 15% each	unknown	critical hits	inside the Heroic Dex weights	bought	text only	live game text
+Veteran's Wrath	34 warrior	critical melee damage	unknown	critical hit damage	inside the weights	bought	text only	live game text
+Weapon Mastery of (class)	40 warrior	weapon base damage	unknown	melee damage	raises all weapons alike, so the order stays	bought	text only	live game text
+Weapon Affinity	15 warrior	weapon procs +10% chance	150%	weapon and aug procs	inside the measured proc values	bought	good	live game text, rank 15 in a live log
+Weapon Stances: Enabled	on or off	1H pair: more procs (20%) and 6% less melee damage taken. Shield: block +10%, procs +20%, 12% less. 2H: more damage, less dodge, parry and AC	same	weapon setup	YES: two-hander, pair or shield; not scored	bought	confirmed for the variant in the warrior log	live game text
+Shield Block	23 warrior	block with a shield; first ranks 1% each	unknown	blocking	only with a shield	bought	text only	live game text
+Twinproc	10 warrior	chance a proc fires twice	unknown	procs	inside the measured proc values	bought	text only	live game text
+Sympathetic Amplification	unknown	damage of weapon and aug procs	unknown	procs from spells	inside the measured proc values	bought	text only	live game text
+Fury of Magic	unknown	spell critical chance	unknown	spell damage	inside the weights	bought	text only	live game text
+Empowered Ingenuity	16 warrior	critical spell damage	unknown	spell and proc damage	inside the weights	bought	text only	live game text
+Destructive Adept	unknown	base damage of spells	unknown	spell damage	inside the weights	bought	text only	live game text
+Healing Gift, Healing Adept	unknown	critical heals, heal size	unknown	healing	inside the weights	bought	text only	live game text
+Spell Casting Mastery	unknown	mana cost, first ranks 2% each	unknown	mana	no	bought	text only	live game text
+Companion's Fury, Companion's Fortification	unknown	pet critical hits, pet HP	unknown	pets	no	bought	text only	live game text
+Innate Regeneration	65	HP regeneration	unknown	regeneration	no	bought	text only	live game text
+Enhanced Reformation	49	endurance regeneration and its item limit	unknown	regeneration	no	bought	text only	live game text

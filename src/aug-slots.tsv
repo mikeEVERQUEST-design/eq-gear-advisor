@@ -1,0 +1,750 @@
+name	types	worn_slots	classes	req_level	lore_group	source
+Salus Faycite Shard: Heroic Renewal	3					seen
+Obsidian Orb of Scrykin Suffering	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Extruded Black Pearl	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Shoulders,Waist,Wrist	*			inferred
+Shard of Unbound Fate	22					listed
+Eye of Life	3					seen
+Pastel Paintbrush	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Quiet Perception	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Divine Schism	listed
+Diminished Oily Vial of the Canny	5					listed
+Phantasmal Luclinite Gem of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Phantasmal Luclinite Intellect or Might	listed
+Extra Planar Potential Shard	13,14					listed
+Reindeer Antlers Ornament	21					seen
+Tempus Faycite Shard: Ward of Assurance	3					seen
+Empathetic Gem of Unraveling Order	5					listed
+Mystic's Gem of Unraveling Order	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Unraveling Order	listed
+Rallos Zek Acolyte's Strategy	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Devotee's Enhancement of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Salus Faycite Shard: Word of Greater Vivification	3					seen
+Unparalleled Sagacious Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Sagacious Gems of Distant Echoes	inferred
+Tempus Faycite Shard: Ward of Commitment	3					seen
+Mythic Charm	5	Ammo,Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Concentrated Goblin Smarts	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Greater Resolve	listed
+Acolyte's Strategy of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Rallos Zek Acolyte's Enhancement	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Acolyte's Enhancement of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Salus Faycite Shard: Determined Renewal	3					seen
+Kaas Akuel xi Temariel	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Lesser Spiritual Intellect or Might	listed
+Spittle Pocked Yttrium Coin	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Greater Spiritual Intellect or Might	listed
+Greedy Plate Arms Ornament	21					seen
+Divine Medallion	5	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Adornment of Love	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Unraveling Mind	listed
+Acolyte's Strategy of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Enhancement of Unspoken Odds	18,19					listed
+Tiny Tessellated Ootheca	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Lesser Gallantry	listed
+Empathetic Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Brilliant Gem of Perpetual Reverie	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Perpetual Reverie	listed
+Greedy Plate Wrist Ornament	21					seen
+Salus Faycite Shard: Avowed Remedy	3					seen
+Arcane Tome	5	Ammo,Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			inferred
+Shimmering Black Pearl	8					seen
+Dovh's Perpetual Diamond	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Greater Restless Intellect or Might	listed
+Greedy Plate Hands Ornament	21					seen
+Reactive Hollow Soulgem	4,8	Primary,Secondary				listed
+Gilded Longsword Ornament	20					seen
+Thraxis' Eye	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Thraxis` Eye	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Votive of The Great Shell	7,8	Secondary	*			listed
+Gilded Tower Shield Ornament	20					seen
+Salus Faycite Shard: Guileless Remedy	3					inferred
+Defiant Claw	5	Ammo,Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			inferred
+Mystic's Gem of Uprising	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Uprising	listed
+Acolyte's Enhancement of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Strategy of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Strategy of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Irae Faycite Shard: Eradicate the Undead	3					seen
+Em's Lost Prayer Ruby	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Lesser Bloodied Intellect or Might	listed
+White Gilded Lodestone	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Shackled	listed
+Greedy Plate Chest Ornament	21					seen
+Dovh's Eternal Diamond	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Greater Bloodied Intellect or Might	listed
+Greedy Plate Legs Ornament	21					seen
+Master's Curio	5	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*		Ancient Treasures	listed
+Brilliant Scalewrought Bauble	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Enthralled	listed
+Greedy Plate Feet Ornament	21					seen
+Tourmaline of Alteration	3					seen
+Copper Flecked Geode of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Secondary,Shoulders,Waist,Wrist	*			inferred
+Acorn of Spite						
+Irae Faycite Shard: Repudiate the Undead	3					seen
+Empathetic Gem of Uprising	5					listed
+Reactive Fretful Pricker	4,8	Primary				listed
+Copper Flecked Geode of Adroitness	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Secondary,Shoulders,Waist,Wrist	*			inferred
+Light	20					seen
+Glittering Token of Serenity	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Velium Threaded Gem of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Secondary,Shoulders,Waist,Wrist	*		Velium Threaded Intellect or Might	listed
+Irae Faycite Shard: Obliterate the Undead	3					seen
+Fractured Arcane Cloth Robe Ornament	21					seen
+Duende Cloth Robe Ornament						
+Bioluminescent Cave Stone	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Gleaming Emblem of the Overseer	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Enhancement of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Strategy of the Selenelion	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Thoughts of Frozen Air	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Greater Torment Brains or Brawn	listed
+Zev'ran's Bauble of Might	7,8	Secondary	*			listed
+Echoing Memoryweave Cloth Robe Ornament						
+Elisel's Gem of Virtue	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Secret Dawn Gem of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Secret Dawn Brains or Brawn	listed
+Frostbitten Nugget	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Greater Burning Lands Brains or Brawn	listed
+Luclinite Ensanguined Gem of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Luclinite Ensanguined Intellect or Might	listed
+Pulsating Axehead Fragment	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Lesser Restless Intellect or Might	listed
+Corrupted Opal Amulet						
+Heroic Jewel of the Self						
+Tear of Wandering Souls						
+Stone of Tranquility	14					seen
+Effervescent Swamp Moss						
+Heroic Empowered Boneshards						
+Salus Faycite Shard: Fervent Light	3					seen
+Shadowed Stone of Knowledge	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Velium Threaded Gem of Adroitness	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Secondary,Shoulders,Waist,Wrist	*			listed
+Silver Soothing of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Warding	inferred
+Salus Faycite Shard: Spiritual Remedy	3					seen
+Shard of Revitalizing Power	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Lesser Torment Brains or Brawn	listed
+Rallos Zek Acolyte's Stealth	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Rallos Zek Devotee's Strategy	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Secret Dawn Hikma	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Secret Dawn Baraea	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Mortal Corporeal Shrewd Zephyr	5					listed
+Harmonious Phantasmal Luclinite Gem of Striking	4,8	Primary,Secondary	*		Phantasmal Luclinite Gem of Striking	inferred
+Image of Innoruuk	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*		Krasnok	inferred
+Wisdom of the Kylong	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Planetary Dagger Medallion	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Lesser Burning Lands Brains or Brawn	listed
+Blazing Euphoria Casting Magic	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Pastletlith's Skill	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Conflagrant Gem of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Silver Enhancement of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Maia's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Shard of Illumination	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Amethyst Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Drachnid Clawpoint	4,8	Primary				inferred
+Eclipsed Bloodflower Ornament	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Steatite Fragment						
+Weeping Heaven Baraea	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Heroic Rockomancy Diamond						
+Astute Riven Candelabra	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Coalesced Fortune	22					seen
+Lovely Tablet of Poetry	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Artisan's Prize	8	Ear	*			seen
+Devotee's Assaulting Magic of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Icy Prism of Avoidance	3					seen
+Acolyte's Assault of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Casting Ice of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Luminous Restless Ice	3					seen
+Weeping Heaven Hikma	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Casting Magic of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Whispering Selenelion Acolyte	listed
+Hardened Glowing Diamond	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Unparalleled Vigorous Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Vigorous Gems of Distant Echoes	inferred
+Tribute to the Fallen	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Complimentary Velium Infused Gem of Striking	4,8	Primary,Range,Secondary	CLR,DRU,ENC,MAG,NEC,SHM,WIZ		Velium Infused Gem of Striking	inferred
+Humongous Corrupted Pincer	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Topaz of Evocation	3					seen
+Reactive Sharpened Gem of Unraveling Order	4,8	Primary				listed
+Harmonious Sharpened Gem of Unraveling Order	4,8	Primary				listed
+Wraithguard Hammer Ornament	20					seen
+Phantasmal Luclinite Stone of Ingenuity	5					listed
+Acolyte's Fortification of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Trinket of the Fire Snail	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Gallant Resonance	listed
+Rekindled Ember	5					listed
+Unparalleled Intellect Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect Gems of Distant Echoes	inferred
+Blazing Icon of Solusek Ro	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Rapidious Sun Shaving	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Entrusted Balanced Gem	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			inferred
+Entrusted Vanguard's Gem						
+Magically Balanced Green Gem	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Entrusted Steadfast Gem						
+Irae Faycite Shard: Thricewoven Effulgence	3					seen
+Brilliant White Pearl	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Reactive Striking Gem of Perpetual Reverie	4,8	Primary,Secondary	*		Striking Gem of Perpetual Reverie	listed
+Reactive Honed Gem of the Shackled	4,8	Primary,Secondary				listed
+Windstone of Virtue	4,8	Primary,Secondary			Windstone of Virtue	listed
+Fractured Arcane Cloth Legs Ornament	21					seen
+Joy of the Dancer	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Stone of Shame	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Glittering Token of Horror	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Mist-Filled Vial	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Entrusted Finesse Gem						
+Entrusted Mighty Gem						
+Copperleaf Cloth Robe Ornament	21					seen
+Green Glory	7,8					listed
+Orb of Delvers' Overzeal						
+Velium Infused Gem of Security	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Velium Infused Gem of Brilliance	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Velium Infused Brains or Brawn	listed
+Shadowed Stone of Cleverness	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Darkened Trakanon's Eye	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Raze's Brainstem	8					seen
+Solus' Polished Gemstone	7,8					seen
+Scholarly Turquoise	5					seen
+Heroic Bloodbound Ruby	8					seen
+Dented Lucky Stein	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Unraveling Mind	listed
+Heroic Cliknar Eye	8					seen
+Gemstone of Convergence	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Dahlena's Pommel Gem	8					seen
+Conflagrant Ingenuity	5					listed
+Medallion of Loathing	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*	130		screenshot
+Resplendent Sulstone of Scholarship						
+Sebilisian Brilliance	5					listed
+Solus' Burnished Gemstone	8					seen
+Reactive Honed Gem of Mirrored Coins	4,8	Primary,Secondary				listed
+Reactive Sharpened Gem of Mirrored Coins	4,8	Primary				listed
+Reactive Honed Gem of Unraveling Order	4,8	Primary,Secondary				listed
+Harmonious Honed Gem of Mirrored Coins	4,8	Primary,Secondary				listed
+Harmonious Sharpened Gem of Mirrored Coins	4,8	Primary				listed
+Velium Empowered Gem of Freezing	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*	115	Velium Empowered Gem	screenshot
+Velium Empowered Gem of Striking	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*	115	Velium Empowered Gem	screenshot
+Velium Empowered Gem of Soothing	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*	115	Velium Empowered Gem	screenshot
+Harmonious Honed Gem of Unraveling Order	4,8	Primary,Secondary				listed
+Reactive Windstone of Virtue	4,8	Primary,Secondary			Windstone of Virtue	listed
+Harmonious Windstone of Virtue	4,7,8	Primary,Secondary			Windstone of Virtue	listed
+Harmonious Striking Gem of Perpetual Reverie	4,8	Primary,Secondary	*		Striking Gem of Perpetual Reverie	listed
+Reactive Devastating Gem of Perpetual Reverie	4,8	Primary	*		Devastating Gem of Perpetual Reverie	listed
+Harmonious Devastating Gem of Perpetual Reverie	4,8	Primary	*		Devastating Gem of Perpetual Reverie	listed
+Reactive Honed Gem of Uprising	4,8	Primary,Secondary	*			listed
+Harmonious Honed Gem of Uprising	4,8	Primary,Secondary	*			listed
+Reactive Phantasmal Luclinite Gem of Striking	4,8	Primary,Secondary	*		Phantasmal Luclinite Gem of Striking	inferred
+Reactive Phantasmal Luclinite Gem of Devastation	4,8	Primary	*		Phantasmal Luclinite Gem of Devastation	inferred
+Harmonious Phantasmal Luclinite Gem of Devastation	4,8	Primary	*		Phantasmal Luclinite Gem of Devastation	inferred
+Reactive Luclinite Ensanguined Gem of Striking	4,8	Primary,Secondary	*		Luclinite Ensanguined Gem of Striking	inferred
+Congruent Luclinite Ensanguined Gem of Striking	4,8	Primary,Secondary	*		Luclinite Ensanguined Gem of Striking	inferred
+Reactive Luclinite Ensanguined Gem of Devastation	4,8	Primary	*		Luclinite Ensanguined Gem of Devastation	inferred
+Congruent Luclinite Ensanguined Gem of Devastation	4,8	Primary	*		Luclinite Ensanguined Gem of Devastation	inferred
+Agile Emblem of Leadership	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Grisly Trophy of the Hunter	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Resolute Sigil of the Dedicated	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Totem of Reckless Luck	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Unsprouted Seed	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Comrade's Chalice of the Crook	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Gem of Favor	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Grimey Honey Pot	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Infinite Acuity	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Mark of Undying Cruelty	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Balanced Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Brilliant Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Flowing Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Mighty Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Nimble Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Steadfast Gem of Mirrored Coins	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Chime of Alaryn	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Sworn Devotion	listed
+Faded Rose of the Dancer	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Sworn Devotion	listed
+Rocky Bauble of the Glutton	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Tideswept Virtue Stone	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Gluttinous Gemstone of Might	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Visage of Dishonor	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Defender's Gem of Mirrored Coins	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Mirrored Coins	listed
+Mystic's Gem of Mirrored Coins	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Mirrored Coins	listed
+Protector's Gem of Mirrored Coins	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Acrobat's Gem of Mirrored Coins	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Attacker of Unspoken Odds	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Casting Ice of Unspoken Odds	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Attacker of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Attacker of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Devotee's Attacker of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Attacker of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Acolyte's Casting Fire of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Devotee's Casting Magic of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Casting Ice of Unspoken Odds	19					listed
+Devotee's Casting Fire of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Casting Ice of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Axe of the Obliterator	7,8	Ammo,Range	BER			inferred
+Silver-Etched Coin	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*		Krasnok	inferred
+Acolyte's Defense of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Attacker of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Assaulting Magic of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Defending Magic of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Whispering Selenelion Acolyte	listed
+Acolyte's Ventral Defense of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Whispering Selenelion Acolyte	listed
+Acolyte's Dorsal Defense of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Whispering Selenelion Acolyte	listed
+Acolyte's Protecting Magic of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Whispering Selenelion Acolyte	listed
+Acolyte's Soothing of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Warding Magic of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Whispering Selenelion Acolyte	listed
+Silver Defense of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Combatant	inferred
+Silver Attacker of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Silver Assaulting Magic of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Silver Defending Magic of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Skill	inferred
+Silver Ventral Defense of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Defense	inferred
+Silver Dorsal Defense of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Defense	inferred
+Silver Casting Magic of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Silver Protecting Magic of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Casting	inferred
+Silver Warding Magic of Jubilation	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Blazing Jubilation Warding	inferred
+Unparalleled Charismatic Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Charismatic Gems of Distant Echoes	inferred
+Devotee's Defense of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Defending Magic of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Ventral Defense of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Dorsal Defense of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Protecting Magic of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Soothing of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Warding Magic of Enduring Harmony	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Vakov's Pendant of Obscurity	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Stealth of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Fortification of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Assault of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Stealth of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Strategy of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Fortification of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Defense of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Assaulting Ice of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Defending Ice of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Ventral Defense of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Dorsal Defense of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Protecting Ice of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Soothing of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Warding Ice  of Legacies Lost	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Devotee's Defense of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Assaulting Ice of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Defending Ice of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Ventral Defense of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Dorsal Defense of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Soothing of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Enhancement of Legacies Lost	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Empyrean Cinder of the Agile	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Secret Dawn Gem of Adroitness	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Flotsam of the Darkened Sea	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Calculating Differential Gear	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Weeping Heaven Qua	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Weeping Heaven Dire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Secret Dawn Qua	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Secret Dawn Dire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Whispering Midnight Defender	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Attacker	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Assaulting Fire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Defending Fire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Assaulting Magic	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Defending Magic	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Ventral Defense	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Dorsal Defense	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Casting Fire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Protecting Fire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Casting Magic	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Protecting Magic	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Soothing	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Warding Fire	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Warding Magic	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Whispering Midnight Enhancement	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Blazing Euphoria Defender	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Attacker	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Assaulting Fire	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Defending Fire	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Assaulting Magic	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Defending Magic	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Ventral Defense	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Dorsal Defense	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Casting Fire	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Protecting Fire	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Protecting Magic	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Soothing	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Warding Fire	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Warding Magic	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Blazing Euphoria Enhancement	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Unparalleled Staminic Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Staminic Gems of Distant Echoes	inferred
+Bella's Charming Diamond	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Frost Covered Shard	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Velium Infused Gem of Adroitness	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Rallos Zek Acolyte's Assault	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Rallos Zek Acolyte's Fortification	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Rallos Zek Devotee's Assault	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Rallos Zek Devotee's Stealth	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Rallos Zek Devotee's Fortification	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Rallos Zek Acolyte's Defense	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Attacker	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Assaulting Ice	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Defending Ice	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Ventral Defense	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Dorsal Defense	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Casting Ice	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Protecting Ice	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Soothing	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Acolyte's Warding Ice	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	inferred
+Rallos Zek Devotee's Defense	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Attacker	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Assaulting Ice	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Defending Ice	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Ventral Defense	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Dorsal Defense	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Casting Ice	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Protecting Ice	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Soothing	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Warding Ice	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	inferred
+Rallos Zek Devotee's Enhancement	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			inferred
+Fantastic Feline Cameo	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Lesser Restless Intellect or Might	listed
+Petrified Sharktooth	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Frozen Piece of the Moon	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Gleaming Gem of Feshlak	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Velium Threaded Gem of Security	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Superlative Sagacious Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Sagacious Gems of Distant Echoes	inferred
+Unparalleled Nimble Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Nimble Gems of Distant Echoes	inferred
+Superlative Finesse Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Finesse Gems of Distant Echoes	inferred
+Unparalleled Finesse Gem of Distant Echoes	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Finesse Gems of Distant Echoes	inferred
+Tooth Fang Earring	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Sylra's Trinket	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Tormented Lere	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Gem of Chaos	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Luclinite Ensanguined Gem of Adroitness	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Luclinite Ensanguined Gem of Security	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Jovial Jharin Jingle	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Smoldering Core of Radir	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Acolyte's Assault of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Stealth of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Fortification of the Selenelion	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Assault of the Selenelion	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Stealth of the Selenelion	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Fortification of the Selenelion	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Grisly Skull of Might	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Greater Spiritual Intellect or Might	listed
+Performer's Lucky Charm	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Phantasmal Luclinite Gem of Vigor	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Phantasmal Luclinite Intellect or Might	listed
+Phantasmal Luclinite Gem of Adroitness	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*	120		screenshot
+Phantasmal Luclinite Gem of Security	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Phantasmal Luclinite Stone of Resilience	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Acolyte's Assault of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Stealth of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Assault of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Stealth of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Devotee's Fortification of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Acolyte's Defense of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Assaulting Fire of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Defending Fire of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Ventral Defense of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Dorsal Defense of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Protecting Fire of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Soothing of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Acolyte's Warding Fire of the Harbinger	18,19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Acolyte	listed
+Devotee's Defense of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Attacker of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Assaulting Fire of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Defending Fire of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Ventral Defense of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Dorsal Defense of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Protecting Fire of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Soothing of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Warding Fire of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Devotee	listed
+Devotee's Enhancement of the Harbinger	19	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Mischievous Reanimating Reagent	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Protective Beak Bauble	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Equivalence of the Trepid Water	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Lazam's Tune	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Sagacious Moon Sliver	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+The Captain's Strength	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Greater Resolve	listed
+Violet Edged Rose	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Pieces of Shredded Wings	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Vigorous Gem of Perpetual Reverie	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Perpetual Reverie	listed
+Adroit Gem of Perpetual Reverie	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Security Gem of Perpetual Reverie	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Resilient Stone of Perpetual Reverie	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Entrusted Mender's Gem	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			inferred
+Leviathan Cabochon	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Enthralled	listed
+Ungerminated Spore	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Steadfast Shadow Gem	7,8	Secondary	*			listed
+Van's Gem of Tranquility	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Glittering Token of Sorrow	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Faskan Rift	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Shackled	listed
+Monitor's Iris Shard	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Immovable Green Gem	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Defender's Gem of Uprising	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Uprising	listed
+Acrobat's Gem of Uprising	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Protector's Gem of Uprising	7,8	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Range,Shoulders,Waist,Wrist	*			listed
+Nimble Gem of Uprising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Flowing Gem of Uprising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Steadfast Gem of Uprising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Druid's Keepsake	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Gallant Resonance	listed
+Gnoll Skull Fragment	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Rift-Touched Cereous Bar	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Arcane Gem of Artfulness	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Overbound Zerk	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of the Divine Schism	listed
+Gem of Sly Wind	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Defender's Gem of Unraveling Order	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Intellect or Might of Unraveling Order	listed
+Acrobat's Gem of Unraveling Order	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Protector's Gem of Unraveling Order	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*			listed
+Balanced Gem of Unraveling Order	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Nimble Gem of Unraveling Order	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Brilliant Gem of Unraveling Order	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Luclinite Ensanguined Gem of Vigor	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Luclinite Ensanguined Intellect or Might	listed
+Velium Infused Gem of Vigor	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Shoulders,Waist,Wrist	*		Velium Infused Brains or Brawn	listed
+Velium Infused Gem of Striking	4,8	Primary,Range,Secondary	*		Velium Infused Gem of Striking	inferred
+Reactive Velium Infused Gem of Striking	4,8	Primary,Range,Secondary	*		Velium Infused Gem of Striking	inferred
+Reactive Velium Threaded Gem of Striking	4,8	Primary,Secondary	*		Velium Threaded Gem of Striking	inferred
+Complimentary Velium Threaded Gem of Striking	4,8	Primary,Secondary	CLR,DRU,ENC,MAG,NEC,SHM,WIZ		Velium Threaded Gem of Striking	inferred
+Velium Threaded Gem of Vigor	7,8	Arms,Back,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Secondary,Shoulders,Waist,Wrist	*		Velium Threaded Intellect or Might	listed
+Velium Threaded Gem of Striking	4,8	Primary,Secondary	*		Velium Threaded Gem of Striking	inferred
+Luclinite Ensanguined Gem of Striking	4,8	Primary,Secondary	*		Luclinite Ensanguined Gem of Striking	inferred
+Phantasmal Luclinite Gem of Striking	4,8	Primary,Secondary	*		Phantasmal Luclinite Gem of Striking	inferred
+Striking Gem of Perpetual Reverie	4,8	Primary,Secondary	*		Striking Gem of Perpetual Reverie	listed
+Honed Gem of Uprising	4,8	Primary,Secondary	*			listed
+Ruby Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Amber Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Jasper Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Jade Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Topaz Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Sapphire Infused Velium Jewel	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Pearlescent Scale	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Dire Hairball	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Seaglass Curio	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Carved Panther Fang	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Chunk of Glowing Health	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Enchanted Ancient Chain	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Shadowed Stone of Tranquility	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Shadowed Stone of Crises	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Shadowed Stone of Waves	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Shadowed Stone of Showers	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Shadowed Stone of Storms	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Pleione's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Alcyone's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Merope's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Caleano's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Taygeta's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Sterope's Gem of Heliacal Rising	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Delight	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Stately Seal of Takish'Hiz	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Glittering Token of Rage	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Glittering Token of Surprise	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Glittering Token of Joy	5	Arms,Back,Charm,Chest,Ear,Face,Feet,Fingers,Hands,Head,Legs,Neck,Primary,Range,Secondary,Shoulders,Waist,Wrist	*			listed
+Captured Reflection of the Aurora	5					listed
+Indurate Monitor Eye	5					listed
+Tumbler's Balancing Orb	5					listed
+Balanced Gem of Uprising	5					listed
+Brilliant Gem of Uprising	5					listed
+Mighty Gem of Uprising	5					listed
+Votive of Unraveling Sinew	5					listed
+Uncanny Deft Wick	5					listed
+Vortex Bauble of Hardiness	5					listed
+Codex of the Eightfold Dance	5					listed
+Comrade's Corrupted Cinderheart	5					listed
+Flowing Gem of Unraveling Order	5					listed
+Mighty Gem of Unraveling Order	5					listed
+Steadfast Gem of Unraveling Order	5					listed
+Candescent Heliotrope	5					listed
+Ransomed Collection	5					listed
+Septagonal Sapphire	5					listed
+Terracotta Torc	5					listed
+Celerity Stone of Perpetual Reverie	5					listed
+Harmonious Stone of Perpetual Reverie	5					listed
+Ingenious Stone of Perpetual Reverie	5					listed
+Intense Stone of Perpetual Reverie	5					listed
+Proficient Stone of Perpetual Reverie	5					listed
+Savvy Stone of Perpetual Reverie	5					listed
+Blakn's Box of Diamonds	5					listed
+Illusive Sound	5					listed
+Mysterious Medicine Vessel	5					listed
+Nimble Crystalline Shard	5					listed
+Norrathian Stone of Sure Flight	5					listed
+Servant's Sustenance	5					listed
+Shade Stone of Intellect	5					listed
+Luclinite Ensanguined Celerity	5					listed
+Luclinite Ensanguined Harmony	5					listed
+Luclinite Ensanguined Ingenuity	5					listed
+Luclinite Ensanguined Intensity	5					listed
+Luclinite Ensanguined Proficiency	5					listed
+Luclinite Ensanguined Resilience	5					listed
+Luclinite Ensanguined Savviness	5					listed
+Axenic's Tears	5					listed
+Driz's Rage	5					listed
+Ethereal Gold Dragon Heart	5					listed
+Flayed Paebala Stone Eye	5					listed
+Icy Barrier of the Loresinger	5					listed
+Massive Stone of Hsagra	5					listed
+Warlord's Stone	5					listed
+Velium Threaded Celerity	5					listed
+Velium Threaded Harmony	5					listed
+Velium Threaded Ingenuity	5					listed
+Velium Threaded Intensity	5					listed
+Velium Threaded Proficiency	5					listed
+Velium Threaded Resilience	5					listed
+Velium Threaded Savviness	5					listed
+Dire Fulgurating Amethyst	5					listed
+Doodad of Aurora's Luminosity	5					listed
+Ossified Eye of the Eelworm	5					listed
+Perfectly Balanced Pocket Knife	5					listed
+Splendid Panther Figurine	5					listed
+Stone of Unified Spirits	5					listed
+Twin Effigies of Knowledge and Experience	5					listed
+Phantasmal Luclinite Stone of Celerity	5					listed
+Phantasmal Luclinite Stone of Harmony	5					listed
+Phantasmal Luclinite Stone of Intensity	5					listed
+Phantasmal Luclinite Stone of Proficiency	5					listed
+Phantasmal Luclinite Stone of Savviness	5					listed
+Bejeweled Bellikos Doll	5					listed
+Crystallized Memories	5					listed
+Frozen Gnome Eye	5					listed
+Prophecy Shard	5					listed
+Silver Frost Crystal	5					listed
+Velium Troll Figurine	5					listed
+Velvet Frost	5					listed
+Velium Infused Celerity	5					listed
+Velium Infused Harmony	5					listed
+Velium Infused Ingenuity	5					listed
+Velium Infused Intensity	5					listed
+Velium Infused Proficiency	5					listed
+Velium Infused Resilience	5					listed
+Velium Infused Savviness	5					listed
+Mortal Corporeal Brawny Zephyr	5					listed
+Mortal Corporeal Deft Zephyr	5					listed
+Mortal Corporeal Equilibrium Zephyr	5					listed
+Mortal Corporeal Incisive Zephyr	5					listed
+Mortal Corporeal Nimble Zephyr	5					listed
+Mortal Corporeal Vigorous Zephyr	5					listed
+Mortal Celestial Brawny Spark	5					listed
+Mortal Celestial Deft Spark	5					listed
+Mortal Celestial Equilibrium Spark	5					listed
+Mortal Celestial Incisive Spark	5					listed
+Mortal Celestial Nimble Spark	5					listed
+Mortal Celestial Shrewd Spark	5					listed
+Mortal Celestial Vigorous Spark	5					listed
+Secret Dawn Celerity	5					listed
+Secret Dawn Harmony	5					listed
+Secret Dawn Ingenuity	5					listed
+Secret Dawn Intensity	5					listed
+Secret Dawn Proficiency	5					listed
+Secret Dawn Resilience	5					listed
+Secret Dawn Savviness	5					listed
+Scale Touched Celerity	5					listed
+Scale Touched Harmony	5					listed
+Scale Touched Ingenuity	5					listed
+Scale Touched Intensity	5					listed
+Scale Touched Proficiency	5					listed
+Scale Touched Resilience	5					listed
+Scale Touched Savviness	5					listed
+Draconic Celerity	5					listed
+Draconic Harmony	5					listed
+Draconic Ingenuity	5					listed
+Draconic Intensity	5					listed
+Draconic Proficiency	5					listed
+Draconic Resilience	5					listed
+Draconic Savviness	5					listed
+Conflagrant Celerity	5					listed
+Conflagrant Harmony	5					listed
+Conflagrant Intensity	5					listed
+Conflagrant Proficiency	5					listed
+Conflagrant Resilience	5					listed
+Conflagrant Savviness	5					listed
+Emblem of Adroitness	5					listed
+Emblem of Combine Diplomacy	5					listed
+Emblem of Finesse	5					listed
+Emblem of Lcea Katta's Insight	5					listed
+Emblem of Potency	5					listed
+Emblem of Tenacity	5					listed
+Emblem of Tsaph Katta's Wisdom	5					listed
+Emblem of Vigor	5					listed
+Sebilisian Celerity	5					listed
+Sebilisian Efficacy	5					listed
+Sebilisian Harmony	5					listed
+Sebilisian Intensity	5					listed
+Sebilisian Proficiency	5					listed
+Sebilisian Prudence	5					listed
+Sebilisian Resilience	5					listed
+Forgotten Gemstone	5				Ancient Treasures	listed
+Nathsar Diamond	5				Ancient Treasures	listed
+Polished Sardonyx of Lunacy	7,8				Intellect or Might of Lesser Gallantry	listed
+Fascinating Medicine Doll	7,8				Lesser Bloodied Intellect or Might	listed
+Small Stone of Shadows	7,8	Secondary	*			listed
+Gooey Shadow Stone	7,8				Greater Bloodied Intellect or Might	listed
+Wrapped Entropy Stone	7,8				Greater Restless Intellect or Might	listed
+Tegi Contemplation Sphere	7,8				Lesser Spiritual Intellect or Might	listed
+Ry`Gorr Glass Gem	7,8					listed
+Sleeper's Essence	7,8					listed
+Purple Haze	7,8				Lesser Torment Brains or Brawn	listed
+Frozen Lizard Scale	7,8					listed
+Spiked Fang	7,8				Greater Torment Brains or Brawn	listed
+Dour Blue	7,8					listed
+Happy Stone	7,8					listed
+Blue Sky	7,8				Lesser Burning Lands Brains or Brawn	listed
+Coronach of Sand	7,8					listed
+Fashioned Hope Stone	7,8				Greater Burning Lands Brains or Brawn	listed
+Secret Dawn Gem of Security	7,8					listed
+Secret Dawn Gem of Vigor	7,8				Secret Dawn Brains or Brawn	listed
+Amplified Amber Gemstone	7,8					listed
+Fragment of Ethereal Steel	7,8					listed
+Marquise Cut Ruby Ornament	7,8					listed
+Earth Love	7,8					listed
+Eye of One	7,8					listed
+Krazzi Stone	7,8					listed
+Magnetic Lodestone	7,8					listed
+V'Deers' Seer's Sneer	7,8					listed
+Conflagrant Gem of Adroitness	7,8					listed
+Conflagrant Gem of Security	7,8					listed
+Conflagrant Gem of Vigor	7,8					listed
+Emblem of the Combine	7,8					listed
+Everburning Cinder	7,8					listed
+Glittering Amber Fragment	7,8					listed
+Gullerback's Jawbone	7,8					listed
+Kaznak's Bulwark Emblem	7,8					listed
+Plaguebringer's Vertebrae	7,8					listed
+Aq' touz Glow	7,8					listed
+Black Claw Fragment	7,8					listed
+Chokidai Eye	7,8					listed
+Deep Mine Bulwark	7,8					listed
+Nathsar Darkness	7,8	Secondary	*			listed
+Stone of Dragon Tolls	7,8					listed
+Token of Hasty Fears	7,8					listed
+Steely Stone of Buckling	7,8	Secondary	*			listed
+Honed Gem of Mirrored Coins	4,8	Primary,Secondary				listed
+Sharpened Gem of Mirrored Coins	4,8	Primary				listed
+Hollow Soulgem	4,8	Primary,Secondary				listed
+Harmonious Hollow Soulgem	4,7,8	Primary,Secondary				listed
+Magnetic Stone Shards	4,8	Primary				listed
+Reactive Magnetic Stone Shards	4,8	Primary				listed
+Harmonious Magnetic Stone Shards	4,8	Primary				listed
+Honed Gem of the Shackled	4,8	Primary,Secondary				listed
+Harmonious Honed Gem of the Shackled	4,7,8	Primary,Secondary				listed
+Sharpened Gem of the Shackled	4,8	Primary				listed
+Reactive Sharpened Gem of the Shackled	4,8	Primary				listed
+Harmonious Sharpened Gem of the Shackled	4,7,8	Primary				listed
+Sharpened Gem of Uprising	4,8	Primary	*			listed
+Reactive Sharpened Gem of Uprising	4,8	Primary	*			listed
+Harmonious Sharpened Gem of Uprising	4,8	Primary	*			listed
+Fretful Pricker	4,8	Primary				listed
+Harmonious Fretful Pricker	4,7,8	Primary				listed
+Honed Gem of Unraveling Order	4,8	Primary,Secondary				listed
+Sharpened Gem of Unraveling Order	4,8	Primary				listed
+Goliath's Amphibian Skin	4,8	Primary,Secondary			Goliath's Amphibian Skin	listed
+Reactive Goliath's Amphibian Skin	4,8	Primary,Secondary			Goliath's Amphibian Skin	listed
+Harmonious Goliath's Amphibian Skin	4,7,8	Primary,Secondary			Goliath's Amphibian Skin	listed
+Trinket of Fen's Return	4,8	Primary			Trinket of Fen's Return	listed
+Reactive Trinket of Fen's Return	4,8	Primary			Trinket of Fen's Return	listed
+Harmonious Trinket of Fen's Return	4,7,8	Primary			Trinket of Fen's Return	listed
+Devastating Gem of Perpetual Reverie	4,8	Primary	*		Devastating Gem of Perpetual Reverie	listed
+Luclinite Ensanguined Gem of Devastation	4,8	Primary	*		Luclinite Ensanguined Gem of Devastation	inferred
+Velium Threaded Gem of Devastation	4,8	Primary	*		Velium Threaded Gem of Devastation	inferred
+Reactive Velium Threaded Gem of Devastation	4,8	Primary	*		Velium Threaded Gem of Devastation	inferred
+Complimentary Velium Threaded Gem of Devastation	4,8	Primary	CLR,DRU,ENC,MAG,NEC,SHM,WIZ		Velium Threaded Gem of Devastation	inferred
+Frozen Grommet	4,8	Primary			Frozen Grommet	inferred
+Reactive Frozen Grommet	4,8	Primary			Frozen Grommet	inferred
+Complimentary Frozen Grommet	4,8	Primary			Frozen Grommet	inferred
+Stone of the Dar Clan	4,8	Primary,Secondary			Stone of the Dar Clan	inferred
+Reactive Stone of the Dar Clan	4,8	Primary,Secondary			Stone of the Dar Clan	inferred
+Complimentary Stone of the Dar Clan	4,8	Primary,Secondary			Stone of the Dar Clan	inferred
+Phantasmal Luclinite Gem of Devastation	4,8	Primary	*		Phantasmal Luclinite Gem of Devastation	inferred
+Indehiscent Fruit	4,8	Primary,Secondary			Indehiscent Fruit	inferred
+Reactive Indehiscent Fruit	4,8	Primary,Secondary			Indehiscent Fruit	inferred
+Harmonious Indehiscent Fruit	4,8	Primary,Secondary			Indehiscent Fruit	inferred
+Stone Chitin Mandible	4,8	Primary			Stone Chitin Mandible	inferred
+Reactive Stone Chitin Mandible	4,8	Primary			Stone Chitin Mandible	inferred
+Harmonious Stone Chitin Mandible	4,8	Primary			Stone Chitin Mandible	inferred
+Frost Covered Whetstone	4,8	Primary,Secondary			Frost Covered Whetstone	inferred
+Reactive Frost Covered Whetstone	4,8	Primary,Secondary			Frost Covered Whetstone	inferred
+Complimentary Frost Covered Whetstone	4,8	Primary,Secondary			Frost Covered Whetstone	inferred
+Shadow Scarab Sliver	4,8	Primary			Shadow Scarab Sliver	inferred
+Reactive Shadow Scarab Sliver	4,8	Primary			Shadow Scarab Sliver	inferred
+Complimentary Shadow Scarab Sliver	4,8	Primary			Shadow Scarab Sliver	inferred
+Velium Infused Gem of Devastation	4,8	Primary	*		Velium Infused Gem of Devastation	inferred
+Reactive Velium Infused Gem of Devastation	4,8	Primary	*		Velium Infused Gem of Devastation	inferred
+Complimentary Velium Infused Gem of Devastation	4,8	Primary	CLR,DRU,ENC,MAG,NEC,SHM,WIZ		Velium Infused Gem of Devastation	inferred
+Razor-Parchment	4,8	Primary				listed
+Elewisa's Favor	4,8	Primary				listed
+Discolored Wood Splinter	4,8	Primary				listed
+Kobold Handprint	4,8	Primary				listed
+Sharpened Steely Emberquartz	4,8	Primary				listed
+Winnowyl's Potato	4,8	Primary,Secondary				listed
+Scalewrought Spoils Souvenir	4,8	Primary,Secondary				listed
+Handworked Gem	4,8	Primary,Secondary				listed
+Rabid Essence	4,8	Primary,Secondary				listed
+Emberquartz Gem of Havoc	4,8	Primary,Secondary				listed
+Frozen Beam of Light	4,8	Primary				listed
+Magma Gleam	4,8	Primary				listed
+Conflagrant Gem of Devastation	4,8	Primary				listed
+Surprising Supercharged Shard	4,8	Primary,Secondary				listed
+Kylong Essence	4,8	Primary,Secondary				listed
+Conflagrant Gem of Striking	4,8	Primary,Secondary				listed
+Claim of the Warbringer	4,8	Primary				inferred
+Pulsing Meteorite Fragment	4,8	Primary,Secondary				inferred
+Orb of Tormented Rage	4,8	Primary,Secondary				inferred
+Fortuitous Jewel	22					listed
+Shadowed Fortune	22					listed
+Hardened Destiny	22					listed
+Spectral Stone of Fate	22					listed
+Frozen Fate	22					listed
+Fate's Accumulator	22					listed
+Kunark Volcanic Dynamo	13,14					listed
